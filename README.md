@@ -49,8 +49,8 @@ This is a Streamlit-based RAG (Retrieval-Augmented Generation) application that 
 Clone this repository and install the required dependencies:
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-name>
+git clone https://github.com/iosierra/rag-chatpdf-bedrock.git
+cd rag-chatpdf-bedrock
 pip install -r requirements.txt
 
 ```
